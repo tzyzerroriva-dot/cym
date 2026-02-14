@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You 🌸💜</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            font-family:'Segoe UI', sans-serif;
+            background:linear-gradient(135deg,#e9d5ff,#6a0dad);
+            text-align:center;
+            color:white;
+        }
+
+        h1{
+            margin-top:40px;
+            font-size:32px;
+        }
+
+        /* Bouquet */
+        .bouquet{
+            margin:30px auto;
+            font-size:55px;
+            line-height:1.2;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float{
+            0%{transform:translateY(0px);}
+            50%{transform:translateY(-10px);}
+            100%{transform:translateY(0px);}
+        }
+
+        /* Envelopes */
+        .envelopes{
+            display:flex;
+            justify-content:center;
+            gap:25px;
+            margin-top:40px;
+            flex-wrap:wrap;
+        }
+
+        .envelope{
+            width:130px;
+            height:85px;
+            background:white;
+            border-radius:8px;
+            position:relative;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .envelope:hover{
+            transform:scale(1.1);
+        }
+
+        .envelope:before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:0;
+            height:0;
+            border-left:65px solid transparent;
+            border-right:65px solid transparent;
+            border-top:45px solid #d8b4fe;
+        }
+
+        /* Popup */
+        .popup{
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.6);
+            display:none;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .popup-content{
+            background:white;
+            color:#6a0dad;
+            padding:30px;
+            border-radius:20px;
+            width:85%;
+            max-width:400px;
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn{
+            from{opacity:0; transform:scale(0.8);}
+            to{opacity:1; transform:scale(1);}
+        }
+
+        button{
+            margin-top:20px;
+            padding:8px 18px;
+            border:none;
+            border-radius:20px;
+            background:#6a0dad;
+            color:white;
+            cursor:pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1> Ito muna flowers ko Hahahahah 🌸💜</h1>
+
+    <div class="bouquet">
+        🌸🌸🌸<br>
+        💐💐💐<br>
+       
+    </div>
+
+    <p>pindot ka isa HAHAHA 💌</p>
+
+    <div class="envelopes">
+        <div class="envelope" onclick="openPopup(1)"></div>
+        <div class="envelope" onclick="openPopup(2)"></div>
+        <div class="envelope" onclick="openPopup(3)"></div>
+    </div>
+
+    <!-- POPUPS -->
+    <div id="popup1" class="popup">
+        <div class="popup-content">
+            <h3> smile, even just a little😆</h3>
+            <p>
+                Happy Valentine's Day, SN. Ito muna for now kasi nasa byahe ako hindi ako nyan aabot sa valentines sabado pati. Basahin mo nalang itong letters ko rito, i hope it will make you smile again, even just a little HSHAHAHA. 
+            </p>
+            <button onclick="closePopup(1)">Close</button>
+        </div>
+    </div>
+
+    <div id="popup2" class="popup">
+        <div class="popup-content">
+            <h3> hvd!🫶 💜</h3>
+            <p>
+                Happy Valentine's Day, Jaz read this a reminder that love exists in many beautiful forms. May your heart feel appreciated, your efforts recognized, and your presence valued. Whether it's romantic love, the steady love of family, the laughter of friends, or the quiet love you're learning to give yourself, may you be surrounded by warmth, hope and full of sincere love from God. Love isn't just about grand gestures; it's in the small, sincere moments that make life softer and brighter, and for the little things that matters for you. Thank you because you exist and i am always proud of you. Happy hearts day dearest SN🫶. 
+            </p>
+            <button onclick="closePopup(2)">Close</button>
+        </div>
+    </div>
+
+    <div id="popup3" class="popup">
+        <div class="popup-content">
+            <h3> yiee binuksan nya 🌸</h3>
+            <p>
+                No matter what happens,
+                I will always choose kindness toward you.
+                You are safe with my intentions,
+                and everything I feel comes from sincerity. Happy hearts day, pasensya na sa website medyo di pa ako batak HAHAHAH promise ko sa susunod maganda na ito lalo, almost 1 month ko rin ito ginawa HAHAHAHAH skl😆😆
+            </p>
+            <button onclick="closePopup(3)">Close</button>
+        </div>
+    </div>
+
+    <script>
+        function openPopup(num){
+            document.getElementById("popup"+num).style.display="flex";
+        }
+
+        function closePopup(num){
+            document.getElementById("popup"+num).style.display="none";
+        }
+    </script>
+
+</body>
+</html>
